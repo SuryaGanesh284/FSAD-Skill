@@ -1,0 +1,12 @@
+Git Version Control Practice Notes
+=====================================
+
+This is a practice project for learning Git version control.
+
+Topics covered:
+- Git initialization
+- Creating and staging files
+- Making commits
+- Branching and merging
+- Working with remote repositories
+
