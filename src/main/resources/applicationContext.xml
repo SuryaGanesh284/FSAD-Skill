@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- 
+        XML Configuration - Constructor Injection
+        Using constructor-arg tags to inject values through constructor
+    -->
+    <bean id="studentConstructor" class="com.training.model.Student">
+        <constructor-arg index="0" value="STU001"/>
+        <constructor-arg index="1" value="John Doe"/>
+        <constructor-arg index="2" value="Computer Science"/>
+        <constructor-arg index="3" value="3"/>
+    </bean>
+
+    <!-- 
+        XML Configuration - Setter Injection
+        Using property tags to inject values through setter methods
+    -->
+    <bean id="studentSetter" class="com.training.model.Student">
+        <property name="studentId" value="STU002"/>
+        <property name="name" value="Jane Smith"/>
+        <!-- Setter injection for course and year -->
+        <property name="course" value="Information Technology"/>
+        <property name="year" value="2"/>
+    </bean>
+
+    <!-- 
+        XML Configuration - Mixed Injection
+        Constructor injection for required fields, Setter injection for optional fields
+    -->
+    <bean id="studentMixed" class="com.training.model.Student">
+        <!-- Constructor injection for studentId and name -->
+        <constructor-arg index="0" value="STU003"/>
+        <constructor-arg index="1" value="Bob Johnson"/>
+        <!-- Setter injection for course and year -->
+        <property name="course" value="Electrical Engineering"/>
+        <property name="year" value="4"/>
+    </bean>
+
+</beans>
+
